@@ -1,0 +1,74 @@
+html {
+  min-height: 100vh;
+  position: relative;
+}
+
+.hero-container {
+  padding-top: 9rem;
+  padding-bottom: 3rem;
+}
+
+.hero-inner {
+  max-width: 900px;
+}
+
+.resume-button {
+  margin: 10px;
+  padding: 15px 32px;
+  text-align: center;
+  transition: 0.3s ease;
+  color: var(--bg);
+  background: var(--accent);
+  border-radius: 999px;
+  display: block;
+  border: 1px solid var(--accent);
+  font-weight: 600;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.resume-button:hover {
+  background: transparent;
+  color: var(--accent);
+}
+
+.resume-button:active {
+  transform: scale(0.96);
+}
+
+.resume-button-secondary {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.resume-button-secondary:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: transparent;
+}
+
+.metrics-strip {
+  width: 100%;
+  max-width: 760px;
+  border: 1px solid var(--border);
+  background: var(--border);
+}
+
+.metrics-cell {
+  background: var(--bg);
+}
+
+.metrics-value {
+  color: var(--accent);
+}
+
+.metrics-label {
+  color: var(--muted);
+}

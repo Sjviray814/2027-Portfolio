@@ -1,0 +1,45 @@
+.timeline {
+  border-top: 1px solid var(--border);
+}
+
+.timeline-row {
+  grid-template-columns: 120px 1fr;
+  gap: 2rem;
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+@media (max-width: 640px) {
+  .timeline-row {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}
+
+.timeline-year {
+  font-size: 1.5rem;
+  color: var(--text);
+}
+
+.timeline-range {
+  color: var(--muted);
+  margin-top: 0.25rem;
+}
+
+.timeline-bullets {
+  color: #d8d6cc;
+  list-style: none;
+  padding: 0;
+}
+
+.timeline-bullets li {
+  position: relative;
+  padding-left: 1.1rem;
+}
+
+.timeline-bullets li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}

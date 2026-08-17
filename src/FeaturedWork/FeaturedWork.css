@@ -1,0 +1,21 @@
+.featured-card {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 14px;
+  padding: 2rem;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.featured-card:hover {
+  border-color: var(--accent-dim);
+  transform: translateY(-4px);
+}
+
+.featured-tag {
+  border: 1px solid var(--border);
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+}
