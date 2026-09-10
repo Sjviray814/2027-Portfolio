@@ -11,15 +11,15 @@ function WebDesign() {
   const accordionData = [
     {
       title: 'Experience',
-      content: `I have experience across the stack — from GraalVM/Kubernetes infrastructure work at IBM, to Scala/TypeScript feature development at CodeMettle, to leading a software team at Viral Marketer LLC building and upgrading client-facing web tools. I focus on performance, clean architecture, and shipping things that hold up in production.`
+      content: `I have experience across the stack — leading a Georgia Tech capstone team building an NLP contract-risk pipeline with Honeywell Aerospace, GraalVM/Kubernetes infrastructure work at IBM, Scala/TypeScript feature development at CodeMettle, and leading a software team at Viral Marketer LLC building and upgrading client-facing web tools. I focus on performance, clean architecture, and shipping things that hold up in production.`
     },
     {
       title: 'Skills & Technologies',
-      content: `I am proficient in HTML, CSS, JavaScript, Python, and Java for software development. I have also used frameworks/libraries such as React.js, Bootstrap, and Tailwind CSS, as well as web building tools like Wordpress and Wix to create front-end and fullstack applications.`
+      content: `I work in Java, Python, C/C++, SQL (Postgres), JavaScript, TypeScript, Scala, and HTML/CSS. On the framework side I use React, Next.js, Node.js, Spring Boot, Django, Flask, TensorFlow, JAX, Tailwind CSS, and Pandas, and I deploy and operate with Docker, Kubernetes, Jenkins, Git, AWS, Linux, MongoDB, and Tableau.`
     },
     {
       title: 'Awards',
-      content: `In 2024, I won the Congressional App Challenge for my Congressional District for my work on DistrictInsights, I have also received a Hispanic Heritage scholarship from the Hispanic Heritage Foundation for my work in web development.`
+      content: `Solo winner of the Congressional App Challenge for NY-18 for my work on DistrictInsights. I'm also a $50,000 Angeles T. Arredondo STEM Scholarship recipient, a Hispanic Heritage Scholar, and my high school's valedictorian.`
     },
     {
       title: 'Future Goals',

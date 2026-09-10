@@ -59,7 +59,7 @@ function Navbar() {
         <button
           className="nav-cta mono text-xs uppercase tracking-widest"
           onClick={() =>
-            window.open('https://drive.google.com/file/d/1HSepF0gjUDk1SZrFpR20IdZWTdNNxNJo/view?usp=sharing', '_blank')
+            window.open('/Stephen_Viray_Resume.pdf', '_blank')
           }
         >
           Resume

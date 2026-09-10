@@ -3,13 +3,25 @@ import './Experience.css'
 const ROLES = [
   {
     date: '2026',
+    range: 'Aug — Dec',
+    company: 'Honeywell Aerospace',
+    role: 'Software Engineering Technical Lead — Georgia Tech Capstone',
+    location: 'Atlanta, GA',
+    bullets: [
+      'Leading a student engineering team building a clause-risk classification pipeline with transformer-based embeddings and fine-tuned semantic similarity scoring, hitting 90%+ F1 across 10+ contracts',
+      'Engineered an NER-based extraction pipeline for liability, indemnification, and payment terms, cutting average contract review from 6 hours to under 2 (65%+ reduction) across a 50-contract pilot with Honeywell legal',
+      'Designed a historical-deal benchmarking layer that scores new contracts against precedent, surfacing 15+ high-risk clauses across a 100-contract pilot',
+    ],
+  },
+  {
+    date: '2026',
     range: 'May — Aug',
     company: 'IBM',
     role: 'Software Engineering Intern',
     location: 'Lowell, MA',
     bullets: [
       'Cut Kubernetes pod memory usage 65–70% at idle and under load via GraalVM AOT compilation and multi-stage Docker builds across a Java/WebSphere Liberty monorepo',
-      'Resolved native-image reflection and class-init failures across five libraries, unblocking a working native binary',
+      'Resolved native-image reflection and class-initialization failures across 10+ libraries, enabling native binary compilation for high-throughput inventory services',
       'Architected KEDA/HPA autoscaling policies in production, cutting compute costs 30% while sustaining stability through 10x traffic spikes',
     ],
   },

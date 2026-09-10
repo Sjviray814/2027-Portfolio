@@ -1,8 +1,8 @@
 import './Hero.css'
 
 const METRICS = [
+  { value: '90%+', label: 'clause-risk F1' },
   { value: '65–70%', label: 'k8s memory cut' },
-  { value: '−30%', label: 'compute cost' },
   { value: '4–6×', label: 'engine throughput' },
   { value: '99%+', label: 'beta uptime' },
 ]
@@ -20,9 +20,10 @@ function Hero() {
         </div>
 
         <div className="text-[#d8d6cc] text-xl md:text-2xl text max-w-3xl">
-          CS + AI student at <span style={{ color: 'var(--accent)' }}>Georgia Tech</span>, most recently a Software
-          Engineering Intern at <span style={{ color: 'var(--accent)' }}>IBM</span>. I like building things that
-          work well under the hood, and I'm always looking for the next interesting problem to dig into.
+CS + AI student at <span style={{ color: 'var(--accent)' }}>Georgia Tech</span> (Dec 2027), currently technical
+          lead on a <span style={{ color: 'var(--accent)' }}>Honeywell Aerospace</span> capstone team and most recently
+          a Software Engineering Intern at <span style={{ color: 'var(--accent)' }}>IBM</span>. I like building things
+          that work well under the hood, and I'm always looking for the next interesting problem to dig into.
         </div>
 
         <div className="button-container flex flex-row justify-center flex-wrap">
@@ -30,7 +31,7 @@ function Hero() {
             className="resume-button"
             role="button"
             onClick={() =>
-              window.open('https://drive.google.com/file/d/1HSepF0gjUDk1SZrFpR20IdZWTdNNxNJo/view?usp=sharing', '_blank')
+              window.open('/Stephen_Viray_Resume.pdf', '_blank')
             }
           >
             My Resume
