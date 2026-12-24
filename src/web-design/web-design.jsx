@@ -11,7 +11,7 @@ function WebDesign() {
   const accordionData = [
     {
       title: 'Experience',
-      content: `I have experience across the stack — leading a Georgia Tech capstone team building an NLP contract-risk pipeline with Honeywell Aerospace, GraalVM/Kubernetes infrastructure work at IBM, Scala/TypeScript feature development at CodeMettle, and leading a software team at Viral Marketer LLC building and upgrading client-facing web tools. I focus on performance, clean architecture, and shipping things that hold up in production.`
+      content: `I have experience across the stack — leading a team building an invoice validation platform for Honeywell Legal, GraalVM/Kubernetes infrastructure work at IBM, Scala/TypeScript feature development at CodeMettle, and leading a software team at Viral Marketer LLC building and upgrading client-facing web tools. I focus on performance, clean architecture, and shipping things that hold up in production.`
     },
     {
       title: 'Skills & Technologies',
