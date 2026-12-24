@@ -2,21 +2,30 @@ import './FeaturedWork.css'
 
 const PROJECTS = [
   {
+    title: 'Vector Search Engine',
+    year: '2026',
+    tagline: 'An HNSW nearest-neighbor index in C++17, benchmarked against FAISS.',
+    description:
+      'Built an approximate nearest-neighbor index from scratch, with heuristic neighbor pruning, ARM NEON and AVX2 distance kernels, and pybind11 bindings that release the GIL for multithreaded search. On SIFT1M (1M vectors) it reaches 99% recall@10 at 15.8K queries per second, 11% faster than FAISS at the same settings. FAISS is still faster at low beam widths, which is the next thing to fix. CI runs on x86 and ARM.',
+    tech: ['C++17', 'SIMD', 'Python', 'pybind11'],
+    link: 'https://github.com/Sjviray814/vecsearch',
+  },
+  {
+    title: 'Combinatorial Game Solver',
+    year: '2026',
+    tagline: 'Monte Carlo tree search for a hidden-information card game.',
+    description:
+      "A search engine for a two-player poker variant with hidden hands. It samples the cards it can't see, searches a tree for each sample, and combines the results. I derived a closed-form formula for a decision's marginal value, showing the same move can vary over 5x in worth by context, sped up the hot path 4–6x, and ported the engine to JavaScript for live play in the browser.",
+    tech: ['Python', 'MCTS', 'JavaScript'],
+    link: 'https://github.com/Sjviray814/Chinese-Poker-GTO',
+  },
+  {
     title: 'ConcertList',
     year: '2026',
     tagline: 'A full-stack concert & rave tracking platform, live in production.',
     description:
       'Architected and launched a full-stack concert/rave tracking platform from scratch — Postgres schema, REST API, show logging, artist rankings, and social profile comparison. Drove a 20-person closed beta to 99%+ uptime and a 7.5+/10 satisfaction score. Secured a production Ticketmaster API integration behind a caching server-side proxy (40–60% hit rate, <2% error rate), growing the public launch to 100+ signups with 40–50% activation.',
     tech: ['Next.js', 'Supabase', 'PostgreSQL', 'Ticketmaster API'],
-    link: null,
-  },
-  {
-    title: 'Combinatorial Game Solver',
-    year: '2026',
-    tagline: 'An Information-Set MCTS engine for a hidden-information card game.',
-    description:
-      "Designed and implemented an Information-Set Monte Carlo Tree Search (ISMCTS) engine from scratch, then derived a closed-form formula for a decision's marginal value — showing identical moves varied over 5x by context. Optimized the engine's hot path for a 4–6x throughput gain, shipped a JS-ported inference engine as an interactive web app for live play, and validated 10+ heuristics via A/B self-play at up to 15,000 games.",
-    tech: ['Python', 'ISMCTS', 'JavaScript'],
     link: null,
   },
 ]
@@ -31,7 +40,7 @@ function FeaturedWork() {
       </div>
 
       <div className="featured-grid w-full mt-10 grid grid-cols-1 md:grid-cols-2 gap-8">
-        {PROJECTS.map(({ title, year, tagline, description, tech }) => (
+        {PROJECTS.map(({ title, year, tagline, description, tech, link }) => (
           <div className="featured-card flex flex-col text-left" key={title}>
             <div className="flex items-baseline justify-between">
               <div className="text font-bold text-2xl header">{title}</div>
@@ -44,6 +53,11 @@ function FeaturedWork() {
                 <span key={t} className="featured-tag">{t}</span>
               ))}
             </div>
+            {link && (
+              <a className="featured-link mono text-sm mt-5" href={link} target="_blank" rel="noreferrer">
+                View the code
+              </a>
+            )}
           </div>
         ))}
       </div>
