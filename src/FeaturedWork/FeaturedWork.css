@@ -19,3 +19,9 @@
   font-size: 0.7rem;
   letter-spacing: 0.04em;
 }
+
+.featured-link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
