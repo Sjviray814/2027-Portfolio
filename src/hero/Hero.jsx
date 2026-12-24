@@ -1,10 +1,10 @@
 import './Hero.css'
 
 const METRICS = [
-  { value: '90%+', label: 'clause-risk F1' },
+  { value: '99%', label: 'recall@10 on SIFT1M' },
   { value: '65–70%', label: 'k8s memory cut' },
-  { value: '4–6×', label: 'engine throughput' },
-  { value: '99%+', label: 'beta uptime' },
+  { value: '320+', label: 'tests on the rules engine' },
+  { value: '4–6×', label: 'solver throughput gain' },
 ]
 
 function Hero() {
@@ -20,8 +20,8 @@ function Hero() {
         </div>
 
         <div className="text-[#d8d6cc] text-xl md:text-2xl text max-w-3xl">
-CS + AI student at <span style={{ color: 'var(--accent)' }}>Georgia Tech</span> (Dec 2027), currently technical
-          lead on a <span style={{ color: 'var(--accent)' }}>Honeywell Aerospace</span> capstone team and most recently
+          CS + AI student at <span style={{ color: 'var(--accent)' }}>Georgia Tech</span> (May 2027), currently technical
+          lead on a <span style={{ color: 'var(--accent)' }}>Honeywell Aerospace</span> project and most recently
           a Software Engineering Intern at <span style={{ color: 'var(--accent)' }}>IBM</span>. I like building things
           that work well under the hood, and I'm always looking for the next interesting problem to dig into.
         </div>
