@@ -3,14 +3,14 @@ import './Experience.css'
 const ROLES = [
   {
     date: '2026',
-    range: 'Aug — Dec',
+    range: 'Aug — Now',
     company: 'Honeywell Aerospace',
-    role: 'Software Engineering Technical Lead — Georgia Tech Capstone',
+    role: 'Software Engineering Technical Lead (Part-Time)',
     location: 'Atlanta, GA',
     bullets: [
-      'Leading a student engineering team building a clause-risk classification pipeline with transformer-based embeddings and fine-tuned semantic similarity scoring, hitting 90%+ F1 across 10+ contracts',
-      'Engineered an NER-based extraction pipeline for liability, indemnification, and payment terms, cutting average contract review from 6 hours to under 2 (65%+ reduction) across a 50-contract pilot with Honeywell legal',
-      'Designed a historical-deal benchmarking layer that scores new contracts against precedent, surfacing 15+ high-risk clauses across a 100-contract pilot',
+      'Leading a 4-engineer team building an invoice validation platform for Honeywell Legal (FastAPI, React/TypeScript, PostgreSQL) that audits outside-counsel invoices against billing guidelines, rate cards, and budgets, with 5-role access control and an append-only audit log',
+      'Architected a deterministic rules engine of 23 pure-function validators with versioned, immutable rulesets, so every finding is reproducible and traceable; backed by 320+ tests',
+      'Built a hardened ingestion pipeline for Excel reports of up to 500K line items, with ZIP-bomb and macro rejection, AES-GCM encryption at rest, and on-prem pgvector search to flag near-duplicate time entries',
     ],
   },
   {
@@ -20,9 +20,9 @@ const ROLES = [
     role: 'Software Engineering Intern',
     location: 'Lowell, MA',
     bullets: [
-      'Cut Kubernetes pod memory usage 65–70% at idle and under load via GraalVM AOT compilation and multi-stage Docker builds across a Java/WebSphere Liberty monorepo',
-      'Resolved native-image reflection and class-initialization failures across 10+ libraries, enabling native binary compilation for high-throughput inventory services',
-      'Architected KEDA/HPA autoscaling policies in production, cutting compute costs 30% while sustaining stability through 10x traffic spikes',
+      "Cut Kubernetes pod memory usage 65–70% at idle and under load on IBM's Inventory Visibility service by migrating a Java/WebSphere Liberty monorepo to GraalVM native image",
+      'Built a custom Java tool that traverses class hierarchies to generate GraalVM reflection configs; with tracing agents, it resolved native-image initialization failures across 1,000+ classes',
+      'Wrote or updated 400+ unit and integration tests for the migration, and scripted the adaptation of integration suites to native-image behavior',
     ],
   },
   {
